@@ -301,3 +301,10 @@ This project demonstrates that modern neural machine translation can be successf
 By combining the MarianMT translation model with a lightweight Python-based architecture, the application delivers reliable Spanish-to-English translation while maintaining strong privacy guarantees, efficient CPU performance, and straightforward deployment.
 
 The modular design also provides a solid foundation for future expansion, optimization, and support for additional language pairs.
+
+
+## Offline setup checklist
+
+- While online, install the Python packages and run `python download_model.py` from the repository root.
+- Keep the downloaded model directory with the application when moving it to an offline computer.
+- Before relying on the offline setup, disconnect from the network, run `python app.py`, and translate a short Spanish sentence.
